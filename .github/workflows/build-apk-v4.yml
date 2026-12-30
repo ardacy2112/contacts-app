@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "source.zip"
+      - "source-v4.zip"
       - ".github/workflows/build-apk.yml"
 
 jobs:
