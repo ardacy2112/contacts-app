@@ -16,7 +16,7 @@ jobs:
       - name: Extract Android project
         run: |
           mkdir -p appsrc
-          unzip -q source.zip -d appsrc
+          unzip -q source-v4.zip -d appsrc
           test -f appsrc/settings.gradle.kts
       - name: Set up Java
         uses: actions/setup-java@v4
